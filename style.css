@@ -1,0 +1,11 @@
+@import url('https://fonts.googleapis.com/css?family=Open+Sans&display=swap');
+* {
+    box-sizing: border-box;
+    
+   }
+.continer{
+  background-color: #fff;
+  }
+button{
+  background-color: aqua;
+}
